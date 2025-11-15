@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تصويت الملصقات</title>
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(to bottom right, #b175c7, #c6a9ed);
+            background-attachment: fixed;
+        }
+
+        #logo {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            width: 80px;
+            height: auto;
+            z-index: 1000;
+        }
+
+        table {
+            width: 95%;
+            margin: 60px auto 20px auto;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: right;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #ab83e3;
+            color: white;
+        }
+
+        button {
+            margin-top: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .progress-container {
+            width: 100%;
+            background-color: #ddd;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        .progress-bar {
+            width: 0%;
+            height: 20px;
+            background-color: #be72e4;
+            text-align: center;
+            color: white;
+            border-radius: 5px;
+        }
+
+        td .progress-bar-text {
+            font-size: 12px;
+            position: absolute;
+            width: 100%;
+            color: white;
+            font-weight: bold;
+        }
+
+        td .progress-wrapper {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <img id="logo" src="/Users/reemalbogami/Desktop/html/logo1.png" alt="شعار المؤتمر">
+
+    <h2>صوت لأفضل بوستر علمي شفته اليوم وشاركهم النجاح</h2>
+    <table>
+        <tr>
+            <th>عنوان الملصق</th>
+            <th>أسماء الطالبات</th>
+            <th>تصويت</th>
+            <th>النتيجة</th>
+        </tr>
+        <!-- مثال على بوستر -->
+        <tr>
+            <td>تصميم وتطوير لعبة تعليمية لتعلم البرمجة والذكاء الاصطناعي باستخدام محرك Unity: دراسة تطويرية</td>
+            <td>أبرار سالم الحربي، نسيم العتيبي</td>
+            <td><button onclick="vote(0)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-0">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>البرمجة بالمايكروبت واثرها على التفكير الابداعي وكفاءات حل المشكلات التعاونية</td>
+            <td>اصالة محسن الزهراني</td>
+            <td><button onclick="vote(1)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-1">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>فعالية تقنية الواقع المعزز في تقليل الفاقد التعليمي بمقرر الدراسات الاسلامية للمرحلة المتوسطة</td>
+            <td>تماضر بشير خيري، لمياء عدنان فلالي</td>
+            <td><button onclick="vote(2)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-2">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>فاعلية برنامج تفاعلي مُعد ببرمجية Articulate Storyline في اكتساب المفاهيم العلمية لمادة الاحياء في وحدة الفيروسات لدى طالبات الصف الأول الثانوي</td>
+            <td>منى محمد الاحمدي</td>
+            <td><button onclick="vote(3)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-3">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>المشروع البحثي: فاعليه برنامج تدريبي رقمي قائم على استراتيجية التعلم بالمشاريع لتنمية مهارات القرن 21 لطالبات المرحله الثانوية</td>
+            <td>هناء هلال الزهراني، الاء الزهراني</td>
+            <td><button onclick="vote(4)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-4">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>أثر توظيف القصص الرقمية في تعزيز مهارة التصنيف لدى أطفال الروضة</td>
+            <td>ريم راجح البقمي، انوار الحكمي، خلود العمري، نبراس هوسه</td>
+            <td><button onclick="vote(5)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-5">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>أثر استخدام التكنولوجيا في تحسين المهارات الأكاديمية لدى طلاب طيف التوحد في مدينة جدة</td>
+            <td>نجوى هارون يعقوب، فايزة مرعي الصيعري، صالحة عامر البارقي</td>
+            <td><button onclick="vote(6)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-6">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>العوامل المؤثرة على قبول أعضاء هيئة التدريس في التعليم العالي بمدينة جدة لاستخدام تقنيات الذكاء الاصطناعي القائم على التعلم التكيفي في ضوء النظرية الموحدة لقبول واستخدام التكنولوجيا (UTAUT)</td>
+            <td>ملاك نتو</td>
+            <td><button onclick="vote(7)">صوت</button></td>
+            <td>
+                <div class="progress-wrapper">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-7">0</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        let votes = Array(8).fill(0);
+        let totalVotes = 0;
+
+        function vote(index) {
+            votes[index]++;
+            totalVotes++;
+            updateProgress();
+        }
+
+        function updateProgress() {
+            for (let i = 0; i < votes.length; i++) {
+                let percent = totalVotes > 0 ? (votes[i] / totalVotes * 100) : 0;
+                let bar = document.getElementById('progress-' + i);
+                bar.style.width = percent + '%';
+                bar.innerText = votes[i]; // يظهر عدد الأصوات داخل الشريط
+            }
+        }
+    </script>
+</body>
+</html>
